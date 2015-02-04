@@ -1,3 +1,3 @@
-![](http://prntscr.com/615y4w)
+![](http://i.imgur.com/1uHoI7l.png)
 
-![](http://prntscr.com/615yen)
+![](http://i.imgur.com/bt4kbpe.png)
